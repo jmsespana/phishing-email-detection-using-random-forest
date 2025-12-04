@@ -1,6 +1,6 @@
 # Large files
 data/phishing_email.csv
-reports/phishing_detector_model. pkl
+reports/phishing_detector_model.pkl
 
 # Virtual environment
 venv/
